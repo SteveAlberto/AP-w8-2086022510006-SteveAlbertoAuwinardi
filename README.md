@@ -1,0 +1,1 @@
+saya menggunakan interface Payable karena clsass employee, salariedemployee, hourlysalariedemployee dan invoice sama sama membutuhkan metode pembayaran untuk menggaji pekerjanya, sehingga dengan adanya interface, keempat kelas tersebut memiliki kontrak agar bisa mendapatkan jumlah yang harus dibayar kepada karyawan.
